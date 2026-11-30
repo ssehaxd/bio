@@ -1,0 +1,49 @@
+.projects-content {
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+    text-align: center;
+    font-family: 'Courier Prime', monospace;
+}
+
+.project-list {
+    margin-top: 24px;
+    list-style: none;
+    border-top: 1px solid #e2e2e2;
+}
+
+.project-item {
+    display: grid;
+    justify-items: center;
+    gap: 8px;
+    padding: 18px 12px;
+    border-bottom: 1px solid #e2e2e2;
+}
+
+.project-item .info-label,
+.project-item .info-value {
+    margin: 0;
+}
+
+.project-details summary {
+    width: fit-content;
+    margin-inline: auto;
+}
+
+.project-details .info-value {
+    margin-top: 8px;
+}
+
+.project-link,
+.project-details summary {
+    color: #555555;
+    font-size: 14px;
+    text-underline-offset: 3px;
+}
+
+.project-link:hover,
+.project-link:focus-visible,
+.project-details summary:hover,
+.project-details summary:focus-visible {
+    color: #000000;
+}
