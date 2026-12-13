@@ -1,6 +1,6 @@
 #canvasContainer {
-    border: 3px solid #ffffff;
-    background: #ffffff;
+    border: 3px solid #000000;
+    background: #000000;
     padding: 20px;
     display: flex;
     align-items: center;
@@ -15,7 +15,7 @@ canvas {
 
 .ascii-art {
     font-family: 'Courier New', monospace;
-    color: #000000;
+    color: #ffffff;
     font-size: 21px;
     line-height: 1;
     margin: 0;

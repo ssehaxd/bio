@@ -13,7 +13,7 @@ function generateFlickerPattern() {
 }
 
 function animate(ts) {
-    let brightness = 0.85 + Math.sin(ts * 0.0001) * 0.03 + Math.random() * 0.02 - 0.01;
+    let brightness = 1.0;
 
     if (ts - lastFlickerEventTime > nextFlickerTime) {
         lastFlickerEventTime = ts;
@@ -26,7 +26,7 @@ function animate(ts) {
     if (timeSinceFlickerStart < 800) {
         const dimProgress = timeSinceFlickerStart / 800;
         const dimCurve = Math.pow(dimProgress, 1.5);
-        brightness = 0.85 - dimCurve * 0.5 + (Math.random() - 0.5) * 0.05;
+        brightness = 1.0 - dimCurve * 0.65 + (Math.random() - 0.5) * 0.05;
     }
     else if (timeSinceFlickerStart < 1500) {
         let totalFlickerTime = 0;
@@ -44,10 +44,10 @@ function animate(ts) {
     }
     else if (timeSinceFlickerStart < 1600) {
         const recoverProgress = (timeSinceFlickerStart - 1500) / 100;
-        brightness = 0.35 + Math.pow(recoverProgress, 3) * 0.5;
+        brightness = 0.35 + Math.pow(recoverProgress, 3) * 0.65;
     }
     else {
-        brightness = 0.85 + Math.sin(ts * 0.0001) * 0.03;
+        brightness = 1.0;
     }
 
     brightness = Math.max(Math.min(brightness, 1.0), 0.05);
