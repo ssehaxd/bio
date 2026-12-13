@@ -36,7 +36,7 @@
 
 .info-label a {
     color: #000000;
-    text-decoration: none;
+    /* text-decoration: none; */
 }
 
 .info-value {
@@ -52,7 +52,7 @@
 
 .info-value a {
     color: #555555;
-    text-decoration: none;
+    /* text-decoration: none; */
 }
 
 .social-links {
